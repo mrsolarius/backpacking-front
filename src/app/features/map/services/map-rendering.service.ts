@@ -24,7 +24,7 @@ export class MapRenderingService implements IMapProvider {
     mapboxgl.accessToken = environment.mapToken;
 
     const defaultOptions: MapboxInitOptions = {
-      style: 'mapbox://styles/mrsolarius/clv7zpye900n101qzevxn3alm',
+      style: environment.mapStyle,
       projection: {
         name: 'globe',
       },

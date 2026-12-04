@@ -35,6 +35,7 @@ Variables supportees (runtime) :
 - BASE_API : URL base du backend (sans /api).
 - SSR_API_URL : URL base du backend cote SSR (sans /api, optionnelle).
 - MAP_TOKEN : token Mapbox.
+- MAP_STYLE : style de la carte Mapbox (optionnelle, defaut `mapbox://styles/mapbox/outdoors-v12`).
 - WEATHER_API_KEY : cle meteo.
 - PORT : port d'ecoute SSR (defaut 4001).
 ### Exemple docker-compose
@@ -50,6 +51,7 @@ services:
       - BASE_API=https://api.example.com
       - SSR_API_URL=https://api.example.com
       - MAP_TOKEN=pk.xxxxx
+      - MAP_STYLE=mapbox://styles/mapbox/outdoors-v12
       - WEATHER_API_KEY=xxxxx
 ```
 
@@ -59,6 +61,7 @@ services:
 BASE_API=https://api.example.com
 SSR_API_URL=
 MAP_TOKEN=pk.xxxxx
+MAP_STYLE=mapbox://styles/mapbox/outdoors-v12
 WEATHER_API_KEY=xxxxx
 ```
 

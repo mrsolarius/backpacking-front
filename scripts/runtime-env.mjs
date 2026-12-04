@@ -8,6 +8,7 @@ const outPath =
 const runtimeEnv = {
   BASE_API: process.env.BASE_API,
   MAP_TOKEN: process.env.MAP_TOKEN,
+  MAP_STYLE: process.env.MAP_STYLE,
   WEATHER_API_KEY: process.env.WEATHER_API_KEY,
 };
 
